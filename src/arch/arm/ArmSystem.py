@@ -264,6 +264,7 @@ class ArmDefaultRelease(Armv8):
         "FEAT_FCMA",
         "FEAT_JSCVT",
         "FEAT_PAuth",
+        "FEAT_LRCPC",
         # Armv8.4
         "FEAT_SEL2",
         "FEAT_TLBIOS",
@@ -272,6 +273,7 @@ class ArmDefaultRelease(Armv8):
         "FEAT_IDST",
         "FEAT_TTST",
         "FEAT_LSE2",
+        "FEAT_LRCPC2",
         # Armv8.5
         "FEAT_FLAGM2",
         "FEAT_EVT",
@@ -353,7 +355,12 @@ class Armv82(Armv81):
 
 
 class Armv83(Armv82):
-    extensions = Armv82.extensions + ["FEAT_FCMA", "FEAT_JSCVT", "FEAT_PAuth"]
+    extensions = Armv82.extensions + [
+        "FEAT_FCMA",
+        "FEAT_JSCVT",
+        "FEAT_PAuth",
+        "FEAT_LRCPC",
+    ]
 
 
 class Armv84(Armv83):
@@ -366,6 +373,7 @@ class Armv84(Armv83):
         "FEAT_TTST",
         "FEAT_FRINTTS",
         "FEAT_LSE2",
+        "FEAT_LRCPC2",
     ]
 
     @classmethod
